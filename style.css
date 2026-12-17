@@ -47,7 +47,7 @@
     height: 100%;
     cursor: pointer;
     transition: 0.3s ease;
-    font-size: clamp(10px, 1.3vw, 18px);
+    font-size: clamp(10px, 1.6vw, 18px);
     
 }
 .nav-links li button:hover{
