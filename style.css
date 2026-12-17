@@ -85,9 +85,9 @@
 }
 .isectxt{
   text-align: center;
-  p{
+}
+.isectxt p {
     color: #bbdefb;
-  }
 }
 /* --------------------------DOCUMENTS STYLE--------------------------------- */
 .docs h1{
