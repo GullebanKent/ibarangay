@@ -77,9 +77,11 @@
     flex-wrap: nowrap;
     gap: 100px;
 }
-.iseclog img{
-  border-radius: 50%;
+.iseclog{
+   img{
+        border-radius: 50%;
         object-fit: cover;
+   }
 }
 .isectxt{
   text-align: center;
