@@ -1,6 +1,6 @@
 /* /---------------header kay libug---------------------/ */
 .navbar {
-     display: flex;
+   display: flex;
     align-items: center; 
     justify-content: space-between; 
     gap: 24px; 
@@ -9,7 +9,7 @@
     min-height: 70px; 
     box-sizing: border-box;
     width: 100%; 
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
 }
 .navbar h2{
     text-align: left;
@@ -74,22 +74,18 @@
     display: flex;
     align-items: center;
     justify-content: center;
-            img{
-        border-radius: 50%;
+    flex-wrap: nowrap;
+    gap: 100px;
+}
+.iseclog img{
+  border-radius: 50%;
         object-fit: cover;
-                }
-            h1{
-            translate: 200px -50px;
-            font-weight: 700;
-        text-align: right;
-            }
-            p{
-        margin: 0;
-        align-self: right;
-        text-align: center;
-        translate: -200px -0px;
-        color: #bbdefb;
-        }
+}
+.isectxt{
+  text-align: center;
+  p{
+    color: #bbdefb;
+  }
 }
 /* --------------------------DOCUMENTS STYLE--------------------------------- */
 .docs h1{
