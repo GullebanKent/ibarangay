@@ -1,13 +1,5 @@
 /* /---------------header kay libug---------------------/ */
 .navbar {
-    /* display: flex;
-    justify-content: space-between;
-    background-color: #0D47A1;
-    padding: 15px 20px;
-    display: flex;  
-    align-items: center;
-    overflow: hidden;
-    flex-wrap: wrap; */
      display: flex;
     align-items: center; 
     justify-content: space-between; 
