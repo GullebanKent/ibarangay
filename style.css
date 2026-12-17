@@ -86,6 +86,7 @@
 }
 .isectxt{
   text-align: center;
+   flex-direction: column;
 }
 /* --------------------------DOCUMENTS STYLE--------------------------------- */
 .docs h1{
