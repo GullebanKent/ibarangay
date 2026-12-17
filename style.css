@@ -34,7 +34,7 @@
     gap: 0px; 
     align-items: stretch;
     padding: clamp(10px, 1vw, 15px) clamp(3px, 1vw, 15px);
-    font-size: clamp(4px, 1.5vw, 10px);
+    font-size: clamp(4px, 1.3vw, 10px);
 }
 .nav-links li button {
     background-color: #0D47A1;
@@ -47,7 +47,7 @@
     height: 100%;
     cursor: pointer;
     transition: 0.3s ease;
-    font-size: clamp(10px, 1.6vw, 18px);
+    font-size: clamp(8px, 1.3vw, 18px);
     
 }
 .nav-links li button:hover{
