@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>iBarangay-Services</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+<nav class="navbar">
+        <div class="piclog"><img src="images/logo.jpg" alt="logo" height="60" width="60"></div>
+        <div class="titlee"><h2 style="color:#fff;">iBARANGAY</h2></div>
+        <ul class="nav-links">
+            
+            <li><button class="HomeB" onclick="window.location.href='index.html'">Home</button></li>
+            <li><button class="AboutB" onclick="window.location.href='About.html'">About</button></li>
+            <li><button class="Services" onclick="window.location.href='Services.html'" style="text-decoration: underline;">Services</button></li>
+            <li><button class="Contactb" onclick="window.location.href='contact.html'">Contact</button></li>
+            <li><button class="officialb" onclick="window.location.href='Officials.html'">Officials</button></li>
+            <li><button class="reportb" onclick="window.location.href='Report.html'">Report</button></li>
+</nav>
+<div class="servicelayout">
+
+    <div class="services">
+                    <div class="box">
+                        <img src="images/papericon.webp" alt="icon"  >
+                        <h3> Barangay Clearance</h3>
+                        <p>Request an official document certifying your good standing in the community.</p>
+                    </div>
+
+                    <div class="box">
+                        <img src="images/indigency.webp" alt="icon">
+                        <h3>Certificate of Indigency</h3>
+                        <p>Obtain a certificate verifying your financial status for assistance purposes.</p>
+                    </div>
+
+                    <div class="box">
+                        <img src="images/residence.webp" alt="icon">
+                        <h3>Certificate of Residency</h3>
+                        <p>Request proof that you are a registered resident of the barangay.</p>
+                    </div>
+
+                    <div class="box">
+                        <img src="images/business.webp" alt="icon">
+                        <h3>Business Permit Assistance</h3>
+                        <P>Get assistance with requirements for establishing or operating a local business.</P>
+                    </div>
+
+                    <div class="box">
+                        <img src="images/incident.webp" alt="icon">
+                        <h3>Blotter and Incident Reporting</h3>
+                        <p>Submit complaints and report incidents or concerns within the community.</p>
+                    </div>
+
+                    <div class="box">
+                        <img src="images/apointment.webp" alt="icon">
+                        <h3>Appointment Scheduling</h3>
+                        <p>Book an appointment with barangay officials for convenient transactions.</p>
+                    </div>
+    </div>
+    <div class="form">
+            <section class="formsec">
+            <img src="images/logo.jpg" alt="logo" height="100" width="100">
+            <h3>APPLICATION FORM</h3>
+            <p>What service do you want to fill out?</p>
+            </section>
+
+            <form class="service-form">
+                <label for="service-select">Select Service</label>
+                <select id="service-select" name="service" required>
+                    <option value="" disabled selected>Choose a Barangay Service:</option>
+                    <option value="clearance">Barangay Clearance</option>
+                    <option value="indigency">Certificate of Indigency</option>
+                    <option value="residency">Certificate of Residency</option>
+                    <option value="business">Business Permit Assistance</option>
+                    <option value="blotter">Blotter and Incident Reporting</option>
+                    <option value="appointment">Appointment Scheduling</option>
+                </select>
+
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your name" required>
+
+                <label for="address">Purok / Street Address</label>
+                <input type="text" id="address" name="address" placeholder="Enter your address" required>
+
+                <label for="contact">Contact Number</label>
+                <input type="tel" id="contact" name="contact" placeholder="ex: 0912 345 6789" required>
+
+                <label for="purpose">Purpose / Details</label>
+                <input id="purpose" name="purpose" rows="4" placeholder="State your details here" required></input>
+
+                <button type="submit" class="submit-btn">Submit Request</button>
+            </form>
+    </div>
+    
+</div>
+
+<footer class="footer">
+  <div class="footerscontain">
+
+    <div class="footerabout">
+        <img src="images/logo.jpg" alt="Logo" class="footerlogo" height="100" width="100">
+        <p>iBARANGAY</p>
+    </div>
+
+    <div class="footerstab">
+      <h4 class="footerheads">QUICK LINKS</h4>
+      <ul class="footerlist">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Services.html">Services</a></li>
+        <li><a href="About.html">About Us</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footerstab">
+      <h4 class="footerheads">OUR SERVICES</h4>
+      <ul class="footerlist">
+        <li><a href="Services.html">Barangay Clearances</a></li>
+        <li><a href="Services.html">Business Permits</a></li>
+        <li><a href="Report.html">Blotters Reports</a></li>
+        <li><a href="Services.html">Certificates Indigency</a></li>
+      </ul>
+    </div>
+
+    <div class="footerstab">
+      <h4 class="footerheads">CONTACT US</h4>
+      <p class="contact-item">info@ibarangay.ph</p>
+      <p class="contact-item">0968-852-6355</p>
+    </div>
+  </div>
+</footer>
+    </body>
+</html>
