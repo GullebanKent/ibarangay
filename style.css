@@ -9,7 +9,7 @@
     min-height: 70px; 
     box-sizing: border-box;
     width: 100%; 
-    flex-wrap: nowrap;
+    flex-shrink: 0%;
 }
 .navbar h2{
     text-align: left;
